@@ -4,5 +4,8 @@
   "randomIdentifier": 9081,
   "solutionName": "WarehouseManagement",
   "publisherName": "ALMLab",
-  "publisherPrefix": "almlab"
+  "publisherPrefix": "almlab",
+  "repo": "gitBT1/alm-lab",
+  "mainRulesetId": 18264359,
+  "mainRulesetName": "alm-lab-main-protection"
 }
