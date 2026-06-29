@@ -7,5 +7,13 @@
   "publisherPrefix": "almlab",
   "repo": "gitBT1/alm-lab",
   "mainRulesetId": 18264359,
-  "mainRulesetName": "alm-lab-main-protection"
+  "mainRulesetName": "alm-lab-main-protection",
+  "devEnvName": "Warehouse dev 9081",
+  "devEnvDomain": "wm-dev-9081",
+  "devEnvUrl": "https://wm-dev-9081.crm4.dynamics.com",
+  "devProfile": "dev",
+  "testEnvName": "Warehouse test 9081",
+  "testEnvDomain": "wm-test-9081",
+  "testEnvUrl": "https://wm-test-9081.crm4.dynamics.com",
+  "testProfile": "test"
 }
