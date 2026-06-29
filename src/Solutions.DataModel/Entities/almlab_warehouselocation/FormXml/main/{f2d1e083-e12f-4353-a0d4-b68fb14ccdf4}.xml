@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{f2d1e083-e12f-4353-a0d4-b68fb14ccdf4}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form shownavigationbar="false" headerdensity="HighWithControls" showImage="false">
+      <tabs>
+        <tab verticallayout="true" id="{7114f278-e7d5-4779-b9d1-6ff09c31e4a9}" IsUserDefined="1" name="generaltab" labelid="{8ac2a49b-20c6-4500-9b24-dcf5825ac7fc}">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{c9cf8838-d4e5-4204-88bf-6c52c6fcea9f}" labelid="{83fc3091-1fae-4ed5-85af-41d563975c27}" name="generalsection">
+                  <labels>
+                    <label description="GENERAL" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{9e7c100d-3e17-4abc-be50-f9e3235ef300}" labelid="{23fcaef3-cff0-4ffd-bd7d-60b9b0bba27f}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_name" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{308d1ea1-efa9-40cc-9271-b325b2ee8158}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c91cd499-e032-4b0a-870e-de72c9e47f76}" showlabel="false" labelid="{348e7cb7-acfc-4ff0-ae16-a843ba2fa497}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{e10fbee8-56e9-447c-b4a5-1e5571ad4965}" showlabel="false" labelid="{cdbb74e5-54fa-4c28-9e82-aa2dee521944}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{8814e826-cbcb-4059-9270-d6127738e253}" showlabel="false" labelid="{a556d9bf-46a4-45a0-b548-3103c9c885a1}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{b1871182-987e-4393-abbd-939f672687d5}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{19a73dea-af1f-445e-b2e8-cf7f8c548939}" showlabel="false" labelid="{b563c0a2-92c8-4a6c-8769-dcdd869e8d31}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{24dcdd49-52a4-4305-8788-094264c0db8f}" showlabel="false" labelid="{9c21d987-074b-47a5-8834-31e7e79cbab7}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{1ff05384-7333-4dee-bce5-cb06cdba2f45}" showlabel="false" labelid="{8819075a-e4a9-490e-81b1-ff39eb41449d}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>0</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Default Warehouse Location Main Form" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A default main form" languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>
