@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{4f9770b5-c5c5-432a-a58c-64d7f0395715}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form shownavigationbar="false" headerdensity="HighWithControls" showImage="false">
+      <tabs>
+        <tab verticallayout="true" id="{a88fb0c7-4378-4f6c-b1cd-afd641932aec}" IsUserDefined="1" name="general" labelid="{f9f443b2-ca28-4525-ae19-25b2e8c2fe9a}">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{f317746f-b11d-4a4c-b66c-49ef9aa3c72f}" labelid="{e46f4b75-4984-447b-b87d-e086282ea099}" name="general">
+                  <labels>
+                    <label description="GENERAL" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{8EE3A882-DA6A-4DD1-ACFA-6A8ED5648B02}" labelid="{3115FC09-48ED-4A60-B134-D01B41D144AF}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{026081ED-185A-493D-BF98-9540B86B9E88}" labelid="{A6497512-AD7E-45BB-898E-FA9428A36D42}">
+                        <labels>
+                          <label description="Capacity" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_capacity" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="almlab_capacity" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{C3537359-14D5-4410-8098-7F5DCC7B4CD4}" labelid="{55B3C82A-C245-4E4A-B5DE-0F6601E534F1}">
+                        <labels>
+                          <label description="Address" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_address" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_address" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A5355099-BD6C-4197-A95A-A2F68448CE2D}" labelid="{1B478BD2-2081-48CC-9BF3-F63BB0E6A780}">
+                        <labels>
+                          <label description="Is Active" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_isactive" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="almlab_isactive" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{DA4ECD86-0C6A-43BF-A615-045D30A51D51}" labelid="{3877DB66-138D-49DD-9720-B6B28CE48C32}">
+                        <labels>
+                          <label description="Notes" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_notes" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="almlab_notes" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{0E81236D-29B2-4ACB-B801-E95B89F6ED94}" rowspan="4" colspan="1" auto="false" showlabel="false">
+                        <labels>
+                          <label description="Warehouse Items" languagecode="1033" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="subgrid" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" uniqueid="{3DED4AD3-B42E-48FE-A3BD-06F996E84952}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>almlab_warehouseitem</TargetEntityType>
+                            <ViewId>{9fe36723-376b-45ca-8f98-d2c3dd7a81e2}</ViewId>
+                            <ViewIds>{9fe36723-376b-45ca-8f98-d2c3dd7a81e2}</ViewIds>
+                            <RelationshipName />
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{1c605bfa-a6cd-4775-85b2-981d27e3b5de}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{c32131f3-9bd0-4758-a3bc-b61583ec1a6d}" showlabel="false" labelid="{fd686f1d-8c8c-4724-960c-d8bbab123fd7}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2e0243e2-94e2-454f-840a-aa38e01ff534}" showlabel="false" labelid="{9bd2f320-a153-407e-9b9a-e69451a3755c}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{69912965-473a-4d4e-a31a-1219518d1a2d}" showlabel="false" labelid="{c13f2e46-568f-4abf-a1e9-99fb9f20e198}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{d7b6ac0e-83cd-4954-813f-b27970b3f8be}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{85d5eac5-6054-4a97-ad27-ce8971a98499}" showlabel="false" labelid="{de70d7b7-ac6c-459c-a31d-d0b2b1164451}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{1d6b5676-a757-4d1d-b4eb-3703c7730c19}" showlabel="false" labelid="{abb8a00b-005a-4f70-a0c7-e3c16983f803}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{4c29de42-a1a1-47e6-9d3f-6ffdaad67b9c}" showlabel="false" labelid="{df81822e-7db6-4ded-8c31-210f46bc3fe4}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Generated Form" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Main form" languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

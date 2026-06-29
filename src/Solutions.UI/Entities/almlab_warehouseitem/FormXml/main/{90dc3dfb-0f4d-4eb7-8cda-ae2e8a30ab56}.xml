@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{90dc3dfb-0f4d-4eb7-8cda-ae2e8a30ab56}</formid>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form shownavigationbar="false" headerdensity="HighWithControls" showImage="false">
+      <tabs>
+        <tab verticallayout="true" id="{f2d2ad7a-3732-429e-af6a-f1d5556384e9}" IsUserDefined="1" name="general" labelid="{94f40117-5b93-493d-a062-adb409104eb6}">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="true" showbar="false" IsUserDefined="0" id="{1464668f-5c75-462e-bc63-0e3b17ca38ff}" labelid="{40547952-2984-4d49-8065-daff4691cd23}" name="general">
+                  <labels>
+                    <label description="GENERAL" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{51BF756A-432D-42CE-9FE6-9441D8B7825B}" labelid="{0EBD1CBA-6CF3-4D25-B298-554B4B345E38}">
+                        <labels>
+                          <label description="Name" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_name" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{44E82FB6-6EF2-4A2B-8C21-F1F661F7C535}" labelid="{8982B53E-6F93-4F75-BCAD-D5320B923AC2}">
+                        <labels>
+                          <label description="SKU" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_sku" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_sku" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A5FF9DB3-BB52-43FB-8CED-B010FFCB9109}" labelid="{BF412DC6-5120-4112-A172-54B6769390A4}">
+                        <labels>
+                          <label description="Available Quantity" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_availablequantity" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="almlab_availablequantity" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{A8E63EDB-0404-4769-AE34-BB1B58847679}" labelid="{B2C23923-978E-4846-8C26-4A1E1A17B211}">
+                        <labels>
+                          <label description="Location" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_locationid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="almlab_locationid" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{CA2D51A0-2ADC-4331-98DD-51CEA41BE1D4}" labelid="{7B5288D7-52B4-42FA-8DF5-667D7EBD3745}">
+                        <labels>
+                          <label description="Description" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_description" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="almlab_description" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{8063CA8A-DA59-4F03-BD21-A662A1E52E06}" labelid="{D6B9B20B-7D27-4CCC-BA07-DD398D123182}">
+                        <labels>
+                          <label description="Unit Price" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_unitprice" classid="{533B9E00-756B-4312-95A0-DC888637AC78}" datafieldname="almlab_unitprice" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2C8D94C9-038C-4335-90A2-091248A6EFE6}" labelid="{5A919B61-783E-4B6C-90BF-4BD87EA2B1D8}">
+                        <labels>
+                          <label description="Weight (kg)" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_weight" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="almlab_weight" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{45E2ADFE-E461-4399-9229-3033E9B0A84F}" labelid="{2106613D-280A-4131-9C75-84B0051FBC6E}">
+                        <labels>
+                          <label description="Category" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_category" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="almlab_category" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{FD17B934-1C9F-42E1-842C-BB940D04A469}" labelid="{88709738-5089-4D12-920C-C82F95AD771A}">
+                        <labels>
+                          <label description="Is Perishable" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_isperishable" classid="{3EF39988-22BB-4F0B-BBBE-64B5A3748AEE}" datafieldname="almlab_isperishable" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2C623DF2-EE9E-4D23-AAA6-0B40CDDD4F14}" labelid="{1C9B1A55-1D74-443A-B8DD-D7BF52C3E1CE}">
+                        <labels>
+                          <label description="Expiration Date" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_expirationdate" classid="{5B773807-9FB2-42db-97C3-7A91EFF8ADFF}" datafieldname="almlab_expirationdate" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{02B04B68-E8C0-49E3-941E-A5F5BCB98CBF}" labelid="{43897D74-80D8-4880-8324-B47ECD039FE7}">
+                        <labels>
+                          <label description="Barcode" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_barcode" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="almlab_barcode" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{C86FF7F0-ECEC-4E35-9F9D-B4DF87492338}" labelid="{DBBB8E7C-5476-4222-A6C8-67F1A81A2BF3}">
+                        <labels>
+                          <label description="Reorder Point" languagecode="1033" />
+                        </labels>
+                        <control id="almlab_reorderpoint" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="almlab_reorderpoint" disabled="false" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell locklevel="0" id="{F29B2D69-D670-4D3F-A712-954FDD01554B}" rowspan="4" colspan="1" auto="false" showlabel="false">
+                        <labels>
+                          <label description="Warehouse Transactions" languagecode="1033" />
+                        </labels>
+                        <control indicationOfSubgrid="true" id="subgrid" classid="{E7A81278-8635-4D9E-8D4D-59480B391C5B}" uniqueid="{07E2834D-EB39-4770-BAD0-387B3C245191}">
+                          <parameters>
+                            <RecordsPerPage>4</RecordsPerPage>
+                            <AutoExpand>Fixed</AutoExpand>
+                            <EnableQuickFind>false</EnableQuickFind>
+                            <EnableViewPicker>false</EnableViewPicker>
+                            <EnableChartPicker>true</EnableChartPicker>
+                            <ChartGridMode>All</ChartGridMode>
+                            <TargetEntityType>almlab_warehousetransaction</TargetEntityType>
+                            <ViewId>{f510939d-654f-4135-b93e-9d4d88e26046}</ViewId>
+                            <ViewIds>{f510939d-654f-4135-b93e-9d4d88e26046}</ViewIds>
+                            <RelationshipName />
+                          </parameters>
+                        </control>
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+      <header id="{f33c0431-c599-4ae2-b985-bac40824b4aa}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{9889e368-539e-4ac5-8645-5f2688e19269}" showlabel="false" labelid="{204fa8b6-7346-4cf7-a42d-eb9bf723cb1e}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{06c46cd4-9465-452a-af80-e76efcfe9592}" showlabel="false" labelid="{a3574da7-c2b8-4bf2-ac90-f0bb584e6dc1}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{6c79eb23-65fc-4768-9110-260a52642f65}" showlabel="false" labelid="{4e19b775-36f6-4db1-9de4-2e37baab39e3}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </header>
+      <footer id="{abd9d0dd-858f-4dae-85b9-76e6c1c0901d}" celllabelposition="Top" columns="111" labelwidth="115" celllabelalignment="Left">
+        <rows>
+          <row>
+            <cell id="{ce995609-d7b5-4c06-87d5-777ea24157a2}" showlabel="false" labelid="{2a03875b-82e5-425f-aa49-0b3ef4c18624}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{2d63c87e-9a93-4eba-aabb-0b1a8628ce3a}" showlabel="false" labelid="{ceba4edd-2f15-456e-8906-8f004ccdf130}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+            <cell id="{88409283-4363-48d9-b176-7b6ef8f830fa}" showlabel="false" labelid="{9cf43113-4575-475c-88a3-bb92f39f3588}">
+              <labels>
+                <label description="" languagecode="1033" />
+              </labels>
+            </cell>
+          </row>
+        </rows>
+      </footer>
+      <DisplayConditions Order="1" FallbackForm="true">
+        <Everyone />
+      </DisplayConditions>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Generated Form" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Main form" languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>
