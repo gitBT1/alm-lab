@@ -22,7 +22,7 @@ $rid = Initialize-RandomIdentifier
 
 function Get-ConnectionByIdOrUrl {
     param(
-        [Parameter(Mandatory)][object[]]$Connections,
+        [Parameter()][object[]]$Connections = @(),
         [Parameter(Mandatory)][string]$Name,
         [Parameter(Mandatory)][string]$Url
     )
